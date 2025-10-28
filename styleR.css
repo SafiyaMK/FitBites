@@ -1,0 +1,106 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comic Sans MS', sans-serif; 
+}
+
+
+body {
+    background-color: #fdfdfd; 
+    color: #555; 
+    padding: 30px;
+}
+
+
+header {
+    margin-bottom: 30px;
+}
+
+
+button {
+    padding: 0;
+    font-size: inherit;
+    background: none;
+    border: none;
+    cursor: pointer;
+   
+}
+
+
+#appitizer , #desserts ,#brfs{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 220px);
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+
+.image-grid div {
+    background-color: #fff9e5; 
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); 
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: auto;
+    
+}
+
+.image-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+
+h4 {
+    font-size: 18px;
+    margin: 15px 0 5px;
+    color: #333;
+    font-weight: bold;
+}
+
+h5 {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+
+
+#addRecipe {
+    /* position: fixed; */
+    bottom: 30px;
+    right: 30px;
+    background-color: #6a1b9a; 
+    color: white;
+    font-size: 20px;
+    width: 50px; 
+    height: 50px;
+    cursor: pointer;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    border-radius: 20px;
+}
+
+#addRecipe:hover {
+    background-color: #8e24aa;
+}
+
+.edit img {
+    height: 178px; 
+    width: 100%; 
+}
+
+header button {
+    font-size: 12px;
+    padding: 8px 15px;
+}

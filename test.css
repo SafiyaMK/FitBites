@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+  }
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+    background: url("file:///C:/Users/user/Desktop/raouh/download%20(11).jpg");
+    background-size: cover;
+    text-align: center;
+    transition: filter 0.7s;
+  }
+  
+  h1 {
+    font-size: 60px;
+    color: rgb(243, 226, 210);
+    font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+    letter-spacing: 4px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .btn {
+    padding: 10px 20px;
+    width: 200px;
+    cursor: pointer;
+    background-color:beige;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+  }
+  
+  .btn:hover {
+    filter: brightness(0.8);
+  }
+  
+  .active.container {
+    filter: blur(5px) brightness(0.7);
+  }
+  
+  .popup-container {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color:rgb(131, 196, 252);
+    width: 400px;
+    height: 260px;
+    top: 30%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+     background: url("ww.jpg"); 
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    opacity: 1;
+    transition: all 0.7s;
+  }
+  
+  h4 {
+    font-size: 30px;
+    margin: 10px 0;
+    font-family: sans-serif;
+    color: black;
+  }
+  
+  label {
+    color: black;
+    font-family: sans-serif;
+  }
+  
+  .popup-btn {
+    background-color: beige;
+    padding: 10px;
+    font-size: 10px;
+    cursor: pointer;
+    border: 2px solid;
+    text-align: center;
+
+  }
+ .popup-btn>a{
+    text-decoration: none;
+    color: black;
+ }
+  
+  .input {
+    border: 2px solid;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 20px;
+    text-align: center;
+  }
+  
+  .input::placeholder {
+    color: lightgray;
+  }
+  
+  .close-icon {
+    position: absolute;
+    right: 20px;
+    cursor: pointer;
+  }
+  
+  .close-icon:hover {
+    color:beige;
+  }
+  
+  .active.popup-container {
+    visibility: hidden;
+    opacity: 0;
+    top: 10%;
+  }
